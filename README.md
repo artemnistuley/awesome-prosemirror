@@ -1,3 +1,5 @@
+
+
 # Awesome ProseMirror [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 
 A toolkit for building rich-text editors on the web.
@@ -7,7 +9,7 @@ A toolkit for building rich-text editors on the web.
 - [Examples](https://prosemirror.net/examples/)
 - [Documentation](https://prosemirror.net/docs/)
 - [Discuss](https://discuss.prosemirror.net/)
-- [Git Repo](https://code.haverbeke.berlin/prosemirror)
+- [Git Repo](https://github.com/ProseMirror/prosemirror)
 
 ## Core modules
 - [prosemirror-state](https://code.haverbeke.berlin/prosemirror/prosemirror-state) - ProseMirror editor state

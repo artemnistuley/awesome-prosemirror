@@ -42,6 +42,7 @@ A toolkit for building rich-text editors on the web.
 - [react-prosemirror](https://github.com/handlewithcarecollective/react-prosemirror) - A library for safely integrating ProseMirror and React
 - [prosemirror-trailing-node](https://github.com/remirror/remirror/tree/main/packages/prosemirror-trailing-node) - A trailing node plugin for the prosemirror editor
 - [prosemirror-paste-rules](https://github.com/remirror/remirror/tree/main/packages/prosemirror-paste-rules) - Better handling of pasted content in the editor
+- [wordpaste](https://github.com/smrifat1411/wordpaste) - A `transformPastedHTML` that cleans Microsoft Word clipboard HTML, keeping equations editable and rebuilding lists
 - [prosemirror-resizable-view](https://github.com/remirror/remirror/tree/main/packages/prosemirror-resizable-view) - A ProseMirror node view that make your node resizable
 - [prosemirror-suggest](https://github.com/remirror/remirror/tree/main/packages/prosemirror-suggest) - Primitives for building your prosemirror suggestion and autocomplete functionality
 - [prosemirror-suggest-changes](https://github.com/handlewithcarecollective/prosemirror-suggest-changes) - A ProseMirror library for enabling Google Docs-style suggestions

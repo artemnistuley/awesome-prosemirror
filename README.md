@@ -59,6 +59,7 @@ A toolkit for building rich-text editors on the web.
 - [prosemirror-placeholder-field](https://github.com/artemnistuley/prosemirror-placeholder-field) - Placeholder Field module for ProseMirror
 - [prosemirror-suggestion-mode](https://github.com/davefowler/prosemirror-suggestion-mode) - Suggestion diffs for prosemirror
 - [prosemirror-link-preview](https://github.com/emergence-engineering/prosemirror-link-preview) - ProseMirror link preview plugin
+- [@quietmark/prosemirror](https://github.com/MaxMB15/Quietmark/tree/main/packages/prosemirror) - Live-preview Markdown editing over a plain-text document: markers hide away from the caret, and the Markdown comes back as typed
 
 ## Editors
 - [ProseKit](https://github.com/prosekit/prosekit) - Framework agnostic and headless rich text editor

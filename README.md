@@ -80,6 +80,7 @@ A toolkit for building rich-text editors on the web.
 - [Fidus Writer](https://github.com/fiduswriter/fiduswriter/tree/main/fiduswriter/document/static/js/modules) - Online collaborative editor for academics
 - [@curvenote/editor](https://github.com/curvenote/editor) - An interactive scientific editor built with ProseMirror, React and Redux
 - [django-prose-editor](https://github.com/matthiask/django-prose-editor) - ProseMirror-based HTML editor for Django
+- [CleanSheet](https://github.com/vedadtaranin/cleansheet-toolbar) - React editor built on Tiptap with a line-following insert menu and custom node views for files, tables and formulas
 
 ## Articles
 - [Pragmatic ProseMirror guide](https://github.com/PierBover/prosemirror-cookbook)
